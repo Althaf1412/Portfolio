@@ -109,7 +109,7 @@ function Contact() {
           </a>
         </div>
         <div className="social-links">
-          <a href="https://www.linkedin.com/in/althaf-a-410637397?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app " target="_blank" rel="noopener noreferrer" className="social-link">
+          <a href="https://www.linkedin.com/in/althaf1412" target="_blank" rel="noopener noreferrer" className="social-link">
             LinkedIn
           </a>
           <a href="https://github.com/Althaf1412 " target="_blank" rel="noopener noreferrer" className="social-link">

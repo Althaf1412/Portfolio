@@ -8,7 +8,7 @@ function Home() {
         <div className="home-content">
           <div className="profile-circle">
             <img
-  src={`${import.meta.env.BASE_URL}certificates/Mypic.jpg`}
+  src={`${import.meta.env.BASE_URL}certificates/myprofilepic.jpg`}
   alt="Althaf Profile"
   className="profile-image"
 />

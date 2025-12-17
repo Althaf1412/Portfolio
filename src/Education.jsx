@@ -86,7 +86,7 @@ function Education() {
           </p>
           <div className="certificate-link">
             <a
-              href="./certificates/CourseCompletion.jpg" // <-- relative path
+              href="https://Althaf1412.github.io/Portfolio/certificates/CourseCompletion.jpg" // <-- relative path
               target="_blank"
               rel="noopener noreferrer"
               className="view-certificate-btn"
