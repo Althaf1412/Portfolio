@@ -1,0 +1,65 @@
+
+:root {
+  /* Core colors */
+  --color-bg: #09090f;
+  --color-surface: #15151f;
+  --color-primary: #8b5cf6;
+  --color-accent: #38bdf8;
+  --color-text: #f8fafc;
+  --color-text-secondary: #a1a1aa;
+
+  /* Supporting colors */
+  --color-primary-light: #a78bfa;
+  --color-primary-dark: #7c3aed;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-glass: rgba(21, 21, 31, 0.65);
+  --color-success: #22c55e;
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(
+    135deg,
+    #8b5cf6,
+    #38bdf8
+  );
+
+  --gradient-glow: radial-gradient(
+    circle,
+    rgba(139, 92, 246, 0.15),
+    transparent 70%
+  );
+
+  /* Typography */
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Layout */
+  --container-width: 1280px;
+  --section-padding: clamp(80px, 10vw, 140px);
+  --container-padding: clamp(20px, 5vw, 64px);
+  --navbar-height: 72px;
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --shadow-glow: 0 0 40px rgba(139, 92, 246, 0.2);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 300ms ease;
+  --transition-slow: 600ms ease;
+
+  /* Layer hierarchy */
+  --z-base: 1;
+  --z-navbar: 100;
+  --z-modal: 500;
+  --z-preloader: 1000;
+
+  color-scheme: dark;
+}
